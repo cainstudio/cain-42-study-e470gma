@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e470-gma-assurance-certificate-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e470-gma-assurance-certificate-2026-11-29/",
+   "decision_id": "fd_fc27717d1a3d45b99dde72e1",
+   "ip_flagged": 0,
+   "merkle_root": "ebfd72a062fbc27de4e5f82a7a02fd2e73c4ee52fc1dde38b70e9a812aa29e53",
+   "seal_label": "OMEGA-000000822",
+   "seal_number": 822,
+   "sealed_at": "2026-11-28T21:18:56Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_gma_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
